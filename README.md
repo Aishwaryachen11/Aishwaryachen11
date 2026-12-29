@@ -1,6 +1,6 @@
 # Hi, I'm Aishwarya! 👋
 
-I predict things, then check I wasn't just lucky.
+I teach computers to make good guesses.
 
 **[Come and play with my machine learning projects](https://aishwaryachen11.github.io/portfolio/)**. Each main one has something to click.
 
